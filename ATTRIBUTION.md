@@ -1,6 +1,6 @@
 # attribution
 
-Detailed license and attribution information for each media source included in the field journal.
+Detailed license and attribution information for each media and document source included in the field journal.
 
 ## AMI Meeting Corpus
 
@@ -95,3 +95,30 @@ Detailed license and attribution information for each media source included in t
 - **What it is:** an invented working week written for this corpus. The scripts are in `tools/verona/story/`. Speech was synthesized with Gemini text-to-speech stock voices (`gemini-2.5-flash-preview-tts`), and the screens were recorded from scripted pages in headless Chromium.
 - **People:** none real. Every person and company in it is fictional, and so is every product they make. Email addresses use reserved `.example` domains.
 - **Segments:** 20 (`journal/20260209`–`journal/20260213`, streams `verona.audio` and `verona.screen`)
+
+## NIST Computer Security Resource Center (CSRC)
+
+- **Provider:** National Institute of Standards and Technology (U.S. Department of Commerce)
+- **URL:** https://csrc.nist.gov/
+- **License:** Public domain (US government work, 17 U.S.C. § 105)
+- **Attribution required:** No
+- **Share-alike:** No
+- **Usage:** Public-domain `.docx`, `.xlsx`, and `.csv` templates and tables under `documents/corpus/` for document-extraction testing
+
+## Apache Tika Test Documents
+
+- **Provider:** The Apache Software Foundation (Apache Tika)
+- **URL:** https://github.com/apache/tika
+- **License:** Apache-2.0
+- **Attribution required:** Yes (license notice)
+- **Share-alike:** No
+- **Usage:** Small parser-validation fixtures across `.docx`, `.xlsx`, `.xlsb`, `.pptx`, `.doc`, `.xls`, `.ppt`, `.odt`, `.ods`, `.odp`, `.rtf`, `.epub`, `.html`, and `.eml` (including password-protected Office and OpenDocument samples) under `documents/corpus/`
+
+## IDPF / W3C EPUB 3 Samples
+
+- **Provider:** W3C EPUB 3 Community Group (formerly IDPF)
+- **URL:** https://github.com/IDPF/epub3-samples
+- **License:** CC-BY-SA 3.0 (packaging); text of *The Waste Land* (T. S. Eliot, 1922) is public domain in the United States
+- **Attribution required:** Yes
+- **Share-alike:** Yes (for the packaged sample)
+- **Usage:** Real multi-section EPUB 3 fixture (`idpf-wasteland.epub`) under `documents/corpus/`

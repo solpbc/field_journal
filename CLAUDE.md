@@ -14,6 +14,9 @@ field_journal/
 │       └── field.screen/
 │           └── HHMMSS_duration/
 │               └── screen.mp4
+├── documents/            # public-domain & open-licensed document fixtures (Office, EPUB, ODF, RTF, CSV, HTML, EML)
+│   ├── corpus/
+│   └── manifest.json
 ├── manifest.json         # per-segment metadata (source, license, duration, what it exercises)
 ├── ATTRIBUTION.md        # detailed license info per source
 ├── tools/                # download/build scripts (python)

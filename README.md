@@ -6,13 +6,14 @@ A curated collection of public domain and permissively-licensed media organized 
 
 The `journal/` directory follows solstone's `day/stream/segment/` structure — a multi-day fixture journal built from real-world audio and screen recordings. Media files are committed directly to git so anyone can clone and use the journal without downloading external resources.
 
-The repo holds three different things. Each has its own use, so when you mention one, name which:
+The repo holds four different things. Each has its own use, so when you mention one, name which:
 
 | Name it | What it is | Use it for |
 |---|---|---|
 | **the corpus** | every segment in `journal/` whose `source` in `manifest.json` is one of the recorded sources below: real people, under the licenses listed. Some have reference transcripts and speaker labels in `reference/` (`has_reference` in the manifest) | testing and measuring the pipeline (transcription, speaker separation, entities, facets) |
 | **the verona week** | the `verona.audio` and `verona.screen` streams in `journal/20260209` to `journal/20260213`, written in `tools/verona/story/`: one invented working week with exact reference transcripts | anything other people will see, since nobody in it is real |
 | **the verona demo journal** | a journal built from the verona week by a released solstone journal (`make demo`), under `.demo/`, and never committed | screenshots, walkthroughs and agent answers; say which journal version built it (its `demo-build.json` records it) |
+| **the document corpus** | public-domain and open-licensed office, ebook, and text documents in `documents/corpus/`, indexed by `documents/manifest.json` | testing document extraction across Office, EPUB, OpenDocument, RTF, CSV, HTML, and EML |
 
 ## sources
 
@@ -28,8 +29,11 @@ The repo holds three different things. Each has its own use, so when you mention
 | [VOiCES](https://iqtlabs.github.io/voices/) | CC-BY 4.0 | Far-field replayed LibriSpeech utterances at multiple mic distances for cross-device drift |
 | [DiPCo Dinner Party Corpus](https://zenodo.org/records/8122551) | CDLA-Permissive-1.0 | Close-talk dinner-party speaker mixes with overlap-rich transcripts |
 | verona (written by sol pbc) | CC-BY 4.0 | A synthetic working week: invented people, meetings, writing and projects, with exact reference transcripts |
+| [NIST CSRC](https://csrc.nist.gov/) | Public domain (US government work) | Real `.docx`, `.xlsx`, and `.csv` templates and tables for document-extraction testing |
+| [Apache Tika Test Documents](https://github.com/apache/tika) | Apache-2.0 | Compact parser fixtures across Office (`.docx`/`.xlsx`/`.xlsb`/`.pptx`/`.doc`/`.xls`/`.ppt`), ODF (`.odt`/`.ods`/`.odp`), `.rtf`, `.epub`, `.html`, `.eml`, and encrypted samples |
+| [IDPF / W3C EPUB 3 Samples](https://github.com/IDPF/epub3-samples) | CC-BY-SA 3.0 (text US public domain) | Real multi-section EPUB 3 fixture (*The Waste Land*, 1922) |
 
-The first nine sources are real recordings of real people. **verona is the exception: it is fiction**, written for this repo, and nobody in it is a real person (see below).
+Among the journal sources, the first nine are real recordings of real people, and **verona is the exception: it is fiction**, written for this repo, and nobody in it is a real person (see below). The final three sources live under `documents/corpus/`.
 
 ## verona: the synthetic week
 
@@ -72,6 +76,9 @@ field_journal/
 │       └── field.screen/
 │           └── HHMMSS_duration/
 │               └── screen.mp4
+├── documents/            # public-domain and open-licensed document fixtures
+│   ├── corpus/           # Office, EPUB, OpenDocument, RTF, CSV, HTML, EML files
+│   └── manifest.json     # per-document format, license, size, SHA-256, source URL
 ├── manifest.json         # per-segment metadata (source, license, duration, what it exercises)
 ├── ATTRIBUTION.md        # detailed license info per source
 ├── tools/                # download/build scripts (python)
@@ -145,4 +152,4 @@ convey `/init` redirect.
 
 AGPL-3.0-only. See [LICENSE](LICENSE) for the project license.
 
-Media files in `journal/` are subject to their individual source licenses — see [ATTRIBUTION.md](ATTRIBUTION.md) for details.
+Media files in `journal/` and fixtures in `documents/corpus/` are subject to their individual source licenses. See [ATTRIBUTION.md](ATTRIBUTION.md) for details.

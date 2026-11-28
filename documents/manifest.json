@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "file": "corpus/nist-sp800-34-bia-template.docx",
+      "format": "docx",
+      "source": "nist-csrc",
+      "license": "Public domain (US government work)",
+      "encrypted": false,
+      "bytes": 28783,
+      "sha256": "3fe358f1cf866c3a6208692517e1705b86581c08bfba49000b95998bc0b581a0",
+      "source_url": "https://csrc.nist.gov/files/pubs/sp/800/34/r1/upd1/final/docs/sp800-34-rev1_bia_template.docx",
+      "description": "NIST SP 800-34 Rev. 1 Business Impact Analysis template (headings, tables, structured prose)"
+    },
+    {
+      "file": "corpus/nist-sp800-171a-assessment-procedures.xlsx",
+      "format": "xlsx",
+      "source": "nist-csrc",
+      "license": "Public domain (US government work)",
+      "encrypted": false,
+      "bytes": 61222,
+      "sha256": "8975a7c1595b4c5a724ee3e72f7e76a848e320be6d9e46027cdf5c8a315bfbc3",
+      "source_url": "https://csrc.nist.gov/files/pubs/sp/800/171/a/final/docs/sp800-171a-assessment-procedures.xlsx",
+      "description": "NIST SP 800-171A assessment procedures workbook (multi-column tables, sheets)"
+    },
+    {
+      "file": "corpus/nist-sp800-171a-assessment-procedures.csv",
+      "format": "csv",
+      "source": "nist-csrc",
+      "license": "Public domain (US government work)",
+      "encrypted": false,
+      "bytes": 132503,
+      "sha256": "adbdcb46836ea581fe8d7c1f768d8fdb6a13e14da465c60b897d9743ee31c51c",
+      "source_url": "https://csrc.nist.gov/files/pubs/sp/800/171/a/final/docs/sp800-171a-assessment-procedures.csv",
+      "description": "NIST SP 800-171A assessment procedures CSV"
+    },
+    {
+      "file": "corpus/tika-word-sample.docx",
+      "format": "docx",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 13436,
+      "sha256": "67797f5691cb5346201f1c40000a959f9f08d05d0b4493b4291e8d5f16e81e65",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testWORD.docx",
+      "description": "Word OOXML sample with paragraphs, headings, and formatting"
+    },
+    {
+      "file": "corpus/tika-word-footnotes.docx",
+      "format": "docx",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 12823,
+      "sha256": "9070094b27ff5201477f4de4b2c027730c66cb889106a1609c5adeed207a59c1",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/footnotes.docx",
+      "description": "Word OOXML document with footnotes"
+    },
+    {
+      "file": "corpus/tika-word-legacy.doc",
+      "format": "doc",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 32768,
+      "sha256": "5ca19b67876f284a0e04ed06df44a004f850629a871fe522d014e1fdff912799",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testWORD.doc",
+      "description": "Legacy binary Word (.doc) document"
+    },
+    {
+      "file": "corpus/tika-excel-formats.xlsx",
+      "format": "xlsx",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 8303,
+      "sha256": "c56368f9a09166eabe373042afefb651341b4d2f9e1fe779148218f93190a2d2",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testEXCEL-formats.xlsx",
+      "description": "Excel OOXML workbook with formatted numbers, dates, and percentages"
+    },
+    {
+      "file": "corpus/tika-excel-binary.xlsb",
+      "format": "xlsb",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 9161,
+      "sha256": "41b0c82bfa682f968d69e05e23137232d6c89ea4f24439786f0b779be319929b",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testEXCEL.xlsb",
+      "description": "Excel Binary Workbook (.xlsb)"
+    },
+    {
+      "file": "corpus/tika-excel-legacy.xls",
+      "format": "xls",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 13824,
+      "sha256": "54b63031a0728f5f422496c044accdd3a7878e911b869902ac6686cb274f8a51",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testEXCEL-formats.xls",
+      "description": "Legacy binary Excel (.xls) workbook with formatted cells"
+    },
+    {
+      "file": "corpus/tika-excel-encrypted.xlsx",
+      "format": "xlsx",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": true,
+      "bytes": 12800,
+      "sha256": "e58713895915de62efead6d99018245cc5490cddd2493c84508b4a67fb001581",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testEXCEL_protected_passtika.xlsx",
+      "description": "Password-protected OOXML Excel workbook (encrypted CFB container)"
+    },
+    {
+      "file": "corpus/tika-ppt-various.pptx",
+      "format": "pptx",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 56659,
+      "sha256": "73e19e877797b9deb87f1d242c3d7aa6edb383258ca90054f9a912d3adb26a73",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testPPT_various.pptx",
+      "description": "PowerPoint OOXML deck with slides, tables, notes, and comments"
+    },
+    {
+      "file": "corpus/tika-ppt-legacy.ppt",
+      "format": "ppt",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 16384,
+      "sha256": "499ccd0de7c0778afa4f6ed08793afd2406b62547373a619a5a78658ae65c4b7",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testPPT.ppt",
+      "description": "Legacy binary PowerPoint (.ppt) deck"
+    },
+    {
+      "file": "corpus/tika-ppt-encrypted.pptx",
+      "format": "pptx",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": true,
+      "bytes": 41472,
+      "sha256": "c06c45e88ab3dcb17ae2c662085be504cad48c836c245367491c448b96c1c02a",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testPPT_protected_passtika.pptx",
+      "description": "Password-protected OOXML PowerPoint deck (encrypted CFB container)"
+    },
+    {
+      "file": "corpus/tika-odt-sample.odt",
+      "format": "odt",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 24286,
+      "sha256": "b6cd74b570a98fcb6d838dd85ab869604e0711812d9533d5ecde0000b24ba7ef",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-miscoffice-module/src/test/resources/test-documents/testODFwithOOo3.odt",
+      "description": "OpenDocument Text (.odt) document"
+    },
+    {
+      "file": "corpus/tika-odt-encrypted.odt",
+      "format": "odt",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": true,
+      "bytes": 12714,
+      "sha256": "93bc474db83b18ac77226265f12d82f94bc0c39a83f37d71e7dad0d8f57030b0",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-miscoffice-module/src/test/resources/test-documents/testODTEncrypted.odt",
+      "description": "Encrypted OpenDocument Text (.odt) document"
+    },
+    {
+      "file": "corpus/tika-ods-sample.ods",
+      "format": "ods",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 7207,
+      "sha256": "4a145b8d935ca91506a7f8a65c3df4e8ff655261337cedbeb4ae2494ec8fe3c3",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-miscoffice-module/src/test/resources/test-documents/testFooter.ods",
+      "description": "OpenDocument Spreadsheet (.ods) workbook"
+    },
+    {
+      "file": "corpus/tika-odp-sample.odp",
+      "format": "odp",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 13975,
+      "sha256": "c786aecfc72a2ff55ede5a21c4dfda14af298cebf1e788da685262da7025c833",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-miscoffice-module/src/test/resources/test-documents/testMasterFooter.odp",
+      "description": "OpenDocument Presentation (.odp) deck"
+    },
+    {
+      "file": "corpus/tika-rtf-various.rtf",
+      "format": "rtf",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 65517,
+      "sha256": "cf00c56fe7099d14b820a0d751324e415f2c09af580f2c96f08614a2aec42c1e",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testRTFVarious.rtf",
+      "description": "Rich Text Format (.rtf) document with Unicode, tables, and formatting"
+    },
+    {
+      "file": "corpus/tika-rtf-table-cells.rtf",
+      "format": "rtf",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 1820,
+      "sha256": "87eeb5be0d8fa43514279e83a31cf80df3077e5f725747f151b4469e53813047",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents/testRTFTableCellSeparation.rtf",
+      "description": "Rich Text Format (.rtf) document testing table cell boundaries"
+    },
+    {
+      "file": "corpus/tika-epub-sample.epub",
+      "format": "epub",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 30552,
+      "sha256": "a4cc54d0311911edab12911168ce9277d8a20d45f3445f93eac61d0e5fd88d2e",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-miscoffice-module/src/test/resources/test-documents/testEPUB.epub",
+      "description": "EPUB sample document"
+    },
+    {
+      "file": "corpus/tika-html-sample.html",
+      "format": "html",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 1163,
+      "sha256": "c84561ac87f7339275f9d6619babcff230e2e6fe32e2e4cd3802caf16ffed1fd",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-html-module/src/test/resources/test-documents/testHTML.html",
+      "description": "HTML sample page"
+    },
+    {
+      "file": "corpus/tika-eml-multipart.eml",
+      "format": "eml",
+      "source": "apache-tika",
+      "license": "Apache-2.0",
+      "encrypted": false,
+      "bytes": 1904,
+      "sha256": "86e5feb18e16178359d6aaa704bd74ceebe7a41f302df5b656f5e6fe0ea34cc5",
+      "source_url": "https://raw.githubusercontent.com/apache/tika/bc502d9c81ae0cfea8c223bb907c5b61c4bc2133/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-mail-module/src/test/resources/test-documents/testRFC822_multipart_attachments.eml",
+      "description": "Saved RFC 822 multipart email (.eml)"
+    },
+    {
+      "file": "corpus/idpf-wasteland.epub",
+      "format": "epub",
+      "source": "idpf-epub3-samples",
+      "license": "CC-BY-SA 3.0",
+      "encrypted": false,
+      "bytes": 101904,
+      "sha256": "1653b9fbe225b89a008f980744d6b89940504a4533b9036821f9d99daf8f6c9c",
+      "source_url": "https://github.com/IDPF/epub3-samples/releases/download/20230704/wasteland.epub",
+      "description": "EPUB 3 edition of T. S. Eliot's The Waste Land (1922 public-domain text, IDPF EPUB 3 sample)"
+    }
+  ]
+}
